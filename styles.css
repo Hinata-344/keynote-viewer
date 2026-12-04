@@ -1,0 +1,7 @@
+.keynote-viewer { display: flex; flex-direction: column; height: 100%; outline: none; }
+.keynote-viewer-toolbar { display: flex; align-items: center; gap: 8px; padding: 6px 10px; border-bottom: 1px solid var(--background-modifier-border); }
+.keynote-viewer-toolbar .spacer { flex: 1; }
+.keynote-viewer-page { min-width: 5em; text-align: center; color: var(--text-muted); }
+.keynote-viewer-stage { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; background: var(--background-secondary); }
+.keynote-viewer-stage canvas { box-shadow: 0 2px 12px rgba(0,0,0,.3); background: #fff; }
+.keynote-viewer-message { padding: 2em; color: var(--text-muted); text-align: center; white-space: pre-wrap; }

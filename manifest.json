@@ -1,0 +1,9 @@
+{
+  "id": "keynote-viewer",
+  "name": "Keynote Viewer",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Open and view Keynote (.key) files inside Obsidian (macOS + Keynote required).",
+  "author": "Hinata-344",
+  "isDesktopOnly": true
+}
